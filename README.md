@@ -1,5 +1,7 @@
-- 👋 Hi, I’m @Abbasiadn
-- 👀 I’m interested in back-end programming , website development 
+- 👋 Hi, I’m Adnan Abbasi
+- 👀 I’m interested in back-end programming , website development
+- I'm PHP Developer with Mysqli
+- Full Stack Developer 
 - 🌱 I’m currently learning MEAN Stack 
 - 💞️ I’m looking to collaborate on website design and development 
   
