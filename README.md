@@ -36,6 +36,6 @@ If you're building meaningful digital products and value clean architecture, tho
 
 **GitHub:** [github.com/Abbasiadn](https://github.com/Abbasiadn)
 
-**LinkedIn:** [Connect with me]((https://www.linkedin.com/in/adnanabbasi939/))
+**LinkedIn:** [Connect with me](https://www.linkedin.com/in/adnanabbasi939/)
 
 **Email:** [Let's talk](mailto:abbasisami939@gmail.com)
