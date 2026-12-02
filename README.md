@@ -1,151 +1,41 @@
 # Hi, I'm Adnan Abbasi 👋
 
-## Frontend Engineer | React.js | Next.js | TypeScript
+Full-stack engineer specialising in modern web development, React-based frontend architecture, and enterprise SaaS applications. I build scalable, user-focused digital experiences with React, Next.js, TypeScript, PHP, and Laravel, working across frontend interfaces, backend integrations, and API-driven systems.
 
-Frontend Developer with nearly **2 years of professional experience** building modern, scalable, and enterprise-level web applications.
+I enjoy solving complex engineering problems, building reusable architectures, and turning business requirements into reliable, maintainable software.
 
-I specialize in **React.js, Next.js, TypeScript, and frontend architecture**, with experience developing business applications, enterprise dashboards, and platforms in the **Governance, Risk & Compliance (GRC) domain**.
+## What I bring to the table
 
-I focus on creating clean, responsive, and maintainable user experiences for complex applications.
+**Frontend** TypeScript · JavaScript · React.js · Next.js · HTML5 · CSS3 · Tailwind CSS · Material UI
 
----
+**Backend** PHP · Laravel · REST APIs · Node.js · MySQL · AJAX · jQuery
 
-## 🚀 About Me
+**AI & Automation** LLM API Integration · AI-powered Applications · Workflow Automation · AI Agents · Python (Learning)
 
-- 💻 Frontend Engineer focused on **React.js & Next.js**
-- ⚡ Nearly **2 years of experience** building web applications
-- 🏢 Experience working with **enterprise and GRC-based applications**
-- 📊 Building dashboards, workflows, and data-driven interfaces
-- 🔗 Experienced in API integration and frontend architecture
-- 🌱 Currently expanding backend skills with **Node.js, Express.js & MongoDB**
-- 🎯 Interested in scalable systems, performance optimization, and modern web technologies
+**Enterprise & Engineering** SaaS Platforms · GRC & Security Systems · Multi-tenant Architecture · Role-Based Access Control · API Integration · Git · GitHub · Docker · Postman
 
----
+## What I specialise in
 
-# 🛠️ Technical Skills
+Building modern frontend applications using React, Next.js, and TypeScript, with a focus on scalable component architecture, responsive interfaces, and performance-driven user experiences.
 
-## Frontend Development
+I approach development with a component-first mindset, creating reusable UI systems and maintainable frontend architectures. From complex dashboards and enterprise workflows to interactive forms and data-driven interfaces, I focus on building applications that remain intuitive for users and manageable for development teams.
 
-- React.js
-- Next.js
-- TypeScript
-- JavaScript (ES6+)
-- HTML5
-- CSS3
-- Tailwind CSS
-- Material UI
-- Bootstrap
+I also work across backend integrations and application logic using PHP and Laravel, connecting frontend experiences with REST APIs, databases, and business workflows. I care about how different parts of an application communicate, how data flows through the system, and how architectural decisions affect long-term maintainability.
 
-## Frontend Architecture
+My experience with enterprise GRC and security platforms has strengthened my understanding of complex business requirements, role-based permissions, multi-tenant applications, and AI-powered capabilities. I enjoy bridging frontend engineering with backend systems to deliver complete product experiences.
 
-- Component-based architecture
-- Responsive design
-- API integration
-- State management
-- Form handling
-- Client & Server Components
-- Performance optimization
+I believe great engineering is about more than making things work. It's about building solutions that are **scalable by design, reliable in production, accessible to users, and maintainable by teams.**
 
-## Backend Knowledge
+## Open to opportunities
 
-- Node.js
-- Express.js
-- MongoDB
-- Mongoose
-- REST APIs
-- JWT Authentication
+Open to opportunities where I can contribute to ambitious product teams, work on challenging engineering problems, and grow as a software engineer.
 
----
+I'm particularly interested in frontend and full-stack engineering roles involving React, Next.js, TypeScript, enterprise SaaS, and AI-powered applications.
 
-# 🏢 Domain Experience
+If you're building meaningful digital products and value clean architecture, thoughtful engineering, and continuous improvement, let's connect.
 
-## Governance, Risk & Compliance (GRC)
+**GitHub:** [github.com/Abbasiadn](https://github.com/Abbasiadn)
 
-Experience contributing to enterprise applications in the GRC domain, including:
+**LinkedIn:** [Connect with me]((https://www.linkedin.com/in/adnanabbasi939/))
 
-- Business workflow applications
-- Compliance-focused platforms
-- Data-driven dashboards
-- Enterprise reporting interfaces
-- Complex form-based systems
-- User management and role-based experiences
-- Integration with backend services and APIs
-
----
-
-# 📌 Professional Projects
-
-## Enterprise GRC Application
-
-Worked on a large-scale enterprise application focused on governance, risk, and compliance workflows.
-
-Responsibilities included:
-
-- Developing modern frontend interfaces
-- Building reusable React components
-- Creating responsive dashboards
-- Integrating APIs
-- Improving user experience
-- Working with complex business workflows
-
-Technologies:
-
-- Next.js
-- React.js
-- TypeScript
-- Material UI
-- REST APIs
-
----
-
-## AI-Based Assessment Platform
-
-Worked on an AI-powered assessment platform with modern web technologies.
-
-Responsibilities included:
-
-- Building interactive user interfaces
-- Implementing real-time features
-- Integrating frontend services
-- Creating smooth user workflows
-
-Technologies:
-
-- Next.js
-- TypeScript
-- React.js
-- Real-time communication
-
----
-
-# 📚 Currently Learning
-
-- Advanced Next.js Architecture
-- Backend Development
-- MongoDB
-- System Design
-- Cloud Technologies
-- Application Security Fundamentals
-
----
-
-# 🏆 Development Focus
-
-I focus on building:
-
-✅ Scalable frontend applications  
-✅ Enterprise-level user interfaces  
-✅ Data-driven dashboards  
-✅ Clean and maintainable code  
-✅ High-performance web experiences  
-
----
-
-# 📫 Connect With Me
-
-GitHub:
-https://github.com/Abbasiadn
-
----
-
-⭐ Building modern web applications with a focus on **Frontend Engineering and Enterprise Solutions**.
+**Email:** [Let's talk](mailto:abbasisami939@gmail.com)
